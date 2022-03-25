@@ -19,7 +19,6 @@ The initial scope will include creating tasks and marking them done.
 - View completed tasks
 
 
-
 ## Iteration 2.
 
 **Introducing multi-tenancy.** Users will be identified by their email addresses.
@@ -33,13 +32,14 @@ The initial scope will include creating tasks and marking them done.
 
 - All existing use cases would have to respect the user
 
+
 ## Iteration 3.
 
 Tasks can have details and a due date.
 
 #### Entities
 
-- Task (Id, Done, Name, Details, DueDate)
+- Task (Id, UserId, Done, Name, Details, DueDate)
 
 #### Use Cases
 
@@ -56,8 +56,8 @@ For the migration, perhaps all the pre-existing tasks would have to be assigned 
 
 #### Entities
 
-- List (Id, Name)
-- Task (Id, ListId, Done, Name, Details, DueDate)
+- List (Id, UserId, Name)
+- Task (Id, ~~UserId,~~ ListId, Done, Name, Details, DueDate)
 
 #### Use Cases
 
@@ -71,9 +71,11 @@ For the migration, perhaps all the pre-existing tasks would have to be assigned 
 
 Tasks can have multiple tags.
 
-
 #### Entities
 
-- Task (Id, Done, Name)
+- Task (Id, ListId, Done, Name, Details, DueDate, Tags[])
 
 #### Use Cases
+
+- View all tasks by a tag across all the lists
+
