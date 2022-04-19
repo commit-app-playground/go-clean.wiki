@@ -13,12 +13,12 @@ The initial scope will include creating tasks and marking them done.
 
 - [x] Create a task
 - [x] View all tasks
-- [ ] Delete task
 - [ ] Edit task name (incl. saving)
 - [ ] View active tasks
   - [ ] Mark task complete/done
 - [ ] View completed tasks
   - [ ] Mark task incomplete/undo
+- [ ] Delete task
 
 
 ## Iteration 2.
